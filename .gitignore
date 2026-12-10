@@ -1,7 +1,0 @@
-.venv/
-__pycache__/
-.ipynb_checkpoints/
-har_data/
-har_run/
-har_run.zip
-*.pt
